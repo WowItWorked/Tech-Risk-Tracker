@@ -35,6 +35,12 @@
   .hv-row:hover { background: #E9EBED !important; }
   .hv-soft:hover { background: #F4F5F6 !important; }
   .hv-ul:hover { text-decoration: underline; }
+  .legal a:hover { text-decoration-color: currentColor !important; }
+  @media print {
+    .legal { margin-left: 0 !important; }
+    .legal a { color: #10314F !important; min-height: 0 !important; padding: 0 12px 0 0 !important; }
+    .legal a::after { content: " (" attr(data-print) ")"; font-weight: 400; }
+  }
   .hv-ul-gray:hover { text-decoration: underline; text-decoration-color: #97A0A8; }
   .fc-navy:focus { border-bottom-color: #10314F !important; }
   .btn-navy:hover { background: #0B2438 !important; }

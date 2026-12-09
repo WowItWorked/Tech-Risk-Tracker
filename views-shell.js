@@ -79,6 +79,10 @@ export function Footer(v) {
         <span style="font-family: 'Public Sans', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 10.5px; color: #8FA3B5;">Updated Hourly, 6 AM–6 PM ET Weekdays</span>
       </div>
       <p style="margin: 12px 0 0 0; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, 0.18); font-family: 'Public Sans', system-ui, sans-serif; font-size: 11px; font-style: italic; line-height: 1.5; color: #B9C7D6; max-width: 110ch; text-wrap: pretty;">Content derives solely from a set of trusted official and vetted sources; every item links to its source. Summaries are AI-drafted.</p>
+      <nav class="legal" aria-label="Site policies" style="display: flex; flex-wrap: wrap; margin: 6px 0 0 -12px;">
+        <a href="../terms.html" data-print="emergingtechrisk.com/terms.html" style="display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 0 12px; font-family: 'Public Sans', system-ui, sans-serif; font-size: 12.5px; font-weight: 600; color: #FFFFFF; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.45); text-underline-offset: 3px;">Terms</a>
+        <a href="../privacy.html" data-print="emergingtechrisk.com/privacy.html" style="display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 0 12px; font-family: 'Public Sans', system-ui, sans-serif; font-size: 12.5px; font-weight: 600; color: #FFFFFF; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.45); text-underline-offset: 3px;">Privacy</a>
+      </nav>
     </div>
   </footer>`;
 }
