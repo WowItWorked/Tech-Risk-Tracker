@@ -194,10 +194,11 @@ class App extends Component {
       + '.tag{font-family:system-ui,sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#4D555C}'
       + '.noprint{margin:0 0 20px 0;text-align:center}'
       + '.noprint button{font-family:system-ui,sans-serif;font-size:13px;font-weight:600;padding:10px 22px;background:#10314F;color:#fff;border:0;border-radius:4px;cursor:pointer}'
+      + '.legal{font-family:system-ui,sans-serif;font-size:10.5px;color:#4D555C;margin-top:24px;border-top:1px solid #E9EBED;padding-top:10px}'
       + '@media print{.noprint{display:none}}';
     w.document.write('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' + esc(title) + '</title><style>' + css + '</style></head><body>'
       + '<div class="noprint"><button onclick="window.print()">Print / save as PDF</button></div>'
-      + inner + '</body></html>');
+      + inner + '<p class="legal">Terms: emergingtechrisk.com/terms.html · Privacy: emergingtechrisk.com/privacy.html</p></body></html>');
     w.document.close();
     setTimeout(() => { try { w.focus(); w.print(); } catch (err) {} }, 350);
   }

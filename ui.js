@@ -1,6 +1,6 @@
 // Shared rendering primitives — Preact + htm, no build step.
-import { h, Component, render } from 'https://esm.sh/preact@10.25.4';
-import htm from 'https://esm.sh/htm@3.1.1';
+import { h, Component, render } from './vendor/preact.module.js';
+import htm from './vendor/htm.module.js';
 
 export const html = htm.bind(h);
 export { h, Component, render };

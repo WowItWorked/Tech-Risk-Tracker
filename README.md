@@ -24,7 +24,7 @@ Catch-up briefs rendered in Meeting Prep are saved to `localStorage` and listed 
 
 ## Architecture
 
-No build step. Preact + htm loaded as ES modules from esm.sh; Google Fonts for type.
+No build step. Preact + htm loaded as ES modules from `vendor/`; web fonts self-hosted in `fonts/`.
 Serve the folder from any static host (GitHub Pages works as-is).
 
 - `index.html` — shell, base CSS (reset, keyframes, hover/focus states)
